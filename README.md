@@ -171,13 +171,15 @@ mcp_groq_project/
 
 ## Swagger API Output
 
-![Swagger Output](image/image1.png)
+## Swagger Output
+
+![Swagger Output](./image/image1.png)
 
 ---
 
 ## MCP Tool Calling Output
 
-![Tool Calling Output](image/image2.png)
+![Tool Calling Output](./image/image2.png)
 
 ---
 
@@ -448,112 +450,3 @@ This project demonstrates core GenAI concepts:
 - LLM + external systems integration
 
 ---
-
-# Future Improvements
-
-This project can be extended with:
-
-## RAG
-
-- ChromaDB
-- FAISS
-- Pinecone
-
----
-
-## Memory
-
-- Redis
-- PostgreSQL
-- Vector memory
-
----
-
-## Multi-Agent Systems
-
-- LangGraph
-- CrewAI
-- AutoGen
-
----
-
-## Real APIs
-
-- Weather APIs
-- Search APIs
-- Finance APIs
-- Maps APIs
-
----
-
-# Production-Level Features
-
-| Feature | Benefit |
-|---|---|
-| Docker | Deployment |
-| JWT Authentication | Security |
-| Redis | Memory |
-| Kubernetes | Scaling |
-| LangSmith | Observability |
-| Celery | Async Tasks |
-
----
-
-# Deployment Platforms
-
-Deploy on:
-
-- Render
-- Railway
-- AWS
-- Azure
-- Google Cloud
-
----
-
-# Learning Outcomes
-
-After building this project you will understand:
-
-- MCP Architecture
-- Tool Calling
-- Agentic AI
-- Groq LLM Integration
-- AI Orchestration
-- FastAPI Backend
-- Function Calling
-- Production AI Systems
-
----
-
-# Official Documentation
-
-## Groq
-
-https://console.groq.com/docs/overview
-
----
-
-## FastAPI
-
-https://fastapi.tiangolo.com
-
----
-
-## MCP
-
-https://modelcontextprotocol.io/introduction
-
----
-
-# Conclusion
-
-This project provides a complete beginner-to-intermediate understanding of:
-
-- MCP
-- Groq
-- Tool Calling
-- AI Agents
-- AI orchestration systems
-
-It serves as a strong foundation for building production-grade AI applications.
